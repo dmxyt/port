@@ -40,7 +40,7 @@ export default function DiscordStatus() {
 		async function fetchDiscordStatus() {
 			try {
 				const response = await fetch(
-					"https://api.lanyard.rest/v1/users/885731228874051624",
+					"https://api.lanyard.rest/v1/users/1410601336978018304",
 				);
 				const json = await response.json();
 				if (json.success) {
